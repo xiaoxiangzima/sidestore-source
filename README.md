@@ -56,7 +56,7 @@ python3 tools/add_app.py --ipa ./xxx.ipa --developer 原作者 --subtitle 一句
 
 ### 批量更新
 
-把仓库写进 `repos.txt`（每行 `owner/repo`，可带 `| --name 名称`），然后：
+把仓库写进 `repos.txt`（每行 `owner/repo`，可带 `| --name 名称`；自建 Gitea 站点直接写完整地址 `https://host/owner/repo`），然后：
 
 ```bash
 python3 tools/update_all.py

@@ -15,6 +15,7 @@ import tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import add_app  # noqa: E402
+import build as builder  # noqa: E402
 
 
 def gh_api(url):
@@ -50,6 +51,16 @@ def main():
     ipa_path = os.path.join(tmpdir, asset["name"])
     if not os.path.exists(ipa_path):
         raise SystemExit(f"下载失败：{ipa_path} 不存在")
+
+    meta = add_app.read_ipa(ipa_path)
+    src = builder.load_json(add_app.SRC_PATH)
+    existing = next((a for a in src["apps"] if a["bundleIdentifier"] == meta["bundleIdentifier"]), None)
+    if existing and any(
+        v["version"] == meta["version"] and str(v.get("buildVersion")) == str(meta["buildVersion"])
+        for v in existing.get("versions", [])
+    ):
+        print(f"已是最新: {meta['bundleIdentifier']} v{meta['version']} ({meta['buildVersion']})")
+        return
 
     developer = args.developer or args.repo.split("/")[0]
     notes = (rel.get("body") or "").strip()
