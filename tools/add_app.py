@@ -73,7 +73,9 @@ def add_app(ipa_path, name=None, developer=None, subtitle="", desc="", icon=None
     if icon:
         ext = os.path.splitext(icon)[1].lower() or ".png"
         icon_rel = f"icons/{bid}{ext}"
-        shutil.copy2(icon, os.path.join(ROOT, icon_rel))
+        dst = os.path.join(ROOT, icon_rel)
+        if os.path.abspath(icon) != os.path.abspath(dst):
+            shutil.copy2(icon, dst)
     elif meta["icon_bytes"]:
         icon_rel = f"icons/{bid}.png"
         with open(os.path.join(ROOT, icon_rel), "wb") as f:

@@ -1,5 +1,6 @@
-# 每行一个 owner/repo，可带参数：
+# 每行一个来源，可带参数：
+#   owner/repo                                  GitHub 仓库
+#   https://host/owner/repo                     Gitea 等自建站点仓库
 # owner/repo | --name 名称 --subtitle 副标题 --icon icons/xxx.png --asset "\.ipa$"
 huami1314/Facet | --name Facet --developer huamidev --subtitle "钱包卡面与状态栏系统自定义工具" --desc "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、红点角标、状态栏覆盖、相机开关、通话录音静音、快捷指令与控制中心小组件，支持 iOS 16.0–27.3 RC。" --icon icons/com.huami.facet.png --asset "\.ipa$"
-
-# Gitea 源（无自动更新，手动入库）：https://git.jbjflab.top/admin/reloc-trajectory
+https://git.jbjflab.top/admin/reloc-trajectory | --name Reloc --developer filzaescaped27 --subtitle "外设级虚拟定位与轨迹模拟" --desc "Reloc 轨迹版：本机虚拟外设级 iOS 定位，支持轨迹模拟、自定义轨迹、真实感漂移、GPX 与 PiP 后台保活；免配对回环，支持 iOS 17.0+。" --icon icons/dev.reloc.ios.png --tint "#6FA8FF" --asset "\.ipa$"
