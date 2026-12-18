@@ -19,6 +19,26 @@
           "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (wi"
         }
       ]
+    },
+    {
+      "name": "Reloc",
+      "bundleIdentifier": "dev.reloc.ios",
+      "developerName": "filzaescaped27",
+      "subtitle": "外设级虚拟定位与轨迹模拟",
+      "localizedDescription": "Reloc 轨迹版：本机虚拟外设级 iOS 定位，支持轨迹模拟、自定义轨迹、真实感漂移、GPX 与 PiP 后台保活；免配对回环，支持 iOS 17.0+。",
+      "iconPath": "icons/dev.reloc.ios.png",
+      "tintColor": "#6FA8FF",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "buildVersion": "3",
+          "date": "2026-12-07",
+          "size": 4935225,
+          "minOSVersion": "17.0",
+          "downloadPath": "ipas/dev.reloc.ios-1.3.0.ipa",
+          "localizedDescription": "Reloc 轨迹版 v1.3.0：本机虚拟外设，免配对/回环/VPN；修复必须进设置开关定位服务才能生效的问题；保留轨迹/GPS 参数与 PiP 保活。"
+        }
+      ]
     }
   ]
 }
