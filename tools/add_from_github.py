@@ -8,29 +8,18 @@ import argparse
 import json
 import os
 import re
+import subprocess
 import sys
 import tempfile
-import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import add_app  # noqa: E402
 
 
-def http_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "sidestore-source-builder", "Accept": "application/vnd.github+json"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read().decode("utf-8"))
-
-
-def download(url, dest):
-    req = urllib.request.Request(url, headers={"User-Agent": "sidestore-source-builder"})
-    with urllib.request.urlopen(req, timeout=300) as r, open(dest, "wb") as f:
-        while True:
-            chunk = r.read(1 << 20)
-            if not chunk:
-                break
-            f.write(chunk)
+def gh_api(url):
+    out = subprocess.check_output(["gh", "api", url], text=True)
+    return json.loads(out)
 
 
 def main():
@@ -45,7 +34,7 @@ def main():
     ap.add_argument("--tint")
     args = ap.parse_args()
 
-    rel = http_json(f"https://api.github.com/repos/{args.repo}/releases/latest")
+    rel = gh_api(f"repos/{args.repo}/releases/latest")
     tag = rel.get("tag_name", "")
     assets = [a for a in rel.get("assets", []) if re.search(args.asset, a["name"], re.I)]
     if not assets:
@@ -53,9 +42,14 @@ def main():
     asset = assets[0]
 
     tmpdir = tempfile.mkdtemp(prefix="ss-ipa-")
+    print(f"下载 {asset['name']} ...")
+    subprocess.check_call([
+        "gh", "release", "download", tag, "-R", args.repo,
+        "-p", asset["name"], "-D", tmpdir,
+    ])
     ipa_path = os.path.join(tmpdir, asset["name"])
-    print(f"下载 {asset['browser_download_url']} ...")
-    download(asset["browser_download_url"], ipa_path)
+    if not os.path.exists(ipa_path):
+        raise SystemExit(f"下载失败：{ipa_path} 不存在")
 
     developer = args.developer or args.repo.split("/")[0]
     notes = (rel.get("body") or "").strip()

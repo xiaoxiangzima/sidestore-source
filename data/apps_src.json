@@ -1,3 +1,24 @@
 {
-  "apps": []
+  "apps": [
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huamidev",
+      "subtitle": "钱包卡面与状态栏系统自定义工具",
+      "localizedDescription": "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、红点角标、状态栏覆盖、相机开关、通话录音静音、快捷指令与控制中心小组件，支持 iOS 16.0–27.3 RC。",
+      "iconPath": "icons/com.huami.facet.png",
+      "tintColor": "#2F6BFF",
+      "versions": [
+        {
+          "version": "0.2.5",
+          "buildVersion": "1",
+          "date": "2026-12-16",
+          "size": 1621341,
+          "minOSVersion": "16.0",
+          "downloadPath": "ipas/com.huami.facet-0.2.5.ipa",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (wi"
+        }
+      ]
+    }
+  ]
 }
