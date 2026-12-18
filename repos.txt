@@ -4,3 +4,4 @@
 # owner/repo | --name 名称 --subtitle 副标题 --icon icons/xxx.png --asset "\.ipa$"
 huami1314/Facet | --name Facet --developer huamidev --subtitle "钱包卡面与状态栏系统自定义工具" --desc "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、红点角标、状态栏覆盖、相机开关、通话录音静音、快捷指令与控制中心小组件，支持 iOS 16.0–27.3 RC。" --icon icons/com.huami.facet.png --asset "\.ipa$"
 https://git.jbjflab.top/admin/reloc-trajectory | --name Reloc --developer filzaescaped27 --subtitle "外设级虚拟定位与轨迹模拟" --desc "Reloc 轨迹版：本机虚拟外设级 iOS 定位，支持轨迹模拟、自定义轨迹、真实感漂移、GPX 与 PiP 后台保活；免配对回环，支持 iOS 17.0+。" --icon icons/dev.reloc.ios.png --tint "#6FA8FF" --asset "\.ipa$"
+kolbicz/WQFiles | --name "WQ Files" --developer kolbicz --subtitle "iOS 文件浏览器、应用数据管理与缓存清理" --desc "适用于 iOS 15 及以上的文件浏览器、应用数据管理器和缓存清理工具：可浏览各 App 数据容器、App Groups 与扩展数据，支持文本/plist/十六进制编辑、SQLite 查看、压缩解压、应用数据备份恢复、缓存清理和快捷指令；基于 worse_query / hotd0g 沙盒访问方案，无需越狱。" --icon icons/cz.kolbi.wqfiles.png --tint "#1E8FC7" --asset "WQFiles\.ipa$"

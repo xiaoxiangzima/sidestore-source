@@ -47,6 +47,27 @@
           "localizedDescription": "Reloc 轨迹版 v1.3.0：本机虚拟外设，免配对/回环/VPN；修复必须进设置开关定位服务才能生效的问题；保留轨迹/GPS 参数与 PiP 保活。"
         }
       ]
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "iOS 文件浏览器、应用数据管理与缓存清理",
+      "localizedDescription": "适用于 iOS 15 及以上的文件浏览器、应用数据管理器和缓存清理工具：可浏览各 App 数据容器、App Groups 与扩展数据，支持文本/plist/十六进制编辑、SQLite 查看、压缩解压、应用数据备份恢复、缓存清理和快捷指令；基于 worse_query / hotd0g 沙盒访问方案，无需越狱。",
+      "iconURL": "https://xiaoxiangzima.github.io/sidestore-source/icons/cz.kolbi.wqfiles.png",
+      "tintColor": "#1E8FC7",
+      "downloadURL": "https://xiaoxiangzima.github.io/sidestore-source/ipas/cz.kolbi.wqfiles-0.9.75.ipa",
+      "versions": [
+        {
+          "version": "0.9.75",
+          "buildVersion": "141",
+          "date": "2026-12-18",
+          "size": 4056626,
+          "downloadURL": "https://xiaoxiangzima.github.io/sidestore-source/ipas/cz.kolbi.wqfiles-0.9.75.ipa",
+          "minOSVersion": "15.0",
+          "localizedDescription": "v0.9.75：修复 iOS 27.3 正式版下应用名称与图标显示；搜索支持设置数量上限（含不限）并从结果定位所在文件夹；部分仅支持重命名的场景现在可以删除；切换器保留应用图标。"
+        }
+      ]
     }
   ]
 }
