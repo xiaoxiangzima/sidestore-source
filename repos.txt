@@ -1,0 +1,2 @@
+# 每行一个 owner/repo，可带参数：
+# owner/repo | --name 名称 --subtitle 副标题 --asset "\.ipa$"

@@ -1,0 +1,9 @@
+{
+  "name": "我的源",
+  "identifier": "com.example.mysource",
+  "subtitle": "自己维护的小仓库",
+  "description": "放一些常用的开源 App",
+  "iconURL": "https://xiaoxiangzima.github.io/sidestore-source/source-icon.png",
+  "tintColor": "#2F6BFF",
+  "apps": []
+}
