@@ -59,6 +59,26 @@
           "localizedDescription": "v0.9.75：修复 iOS 27.3 正式版下应用名称与图标显示；搜索支持设置数量上限（含不限）并从结果定位所在文件夹；部分仅支持重命名的场景现在可以删除；切换器保留应用图标。"
         }
       ]
+    },
+    {
+      "name": "Erosion-CN",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "subtitle": "iOS 系统配置与 MobileGestalt 工具箱",
+      "localizedDescription": "面向 iOS / iPadOS 27.0–27.2.1 与 27.3 beta 1（26.x 部分支持）的中英双语系统配置与 MobileGestalt 研究工具箱：支持原位覆盖写入与回读校验、双备份一键恢复、国行 Apple 智能解锁、海外 eSIM 与 FaceTime 音频解锁、应用数据备份、缓存清理及电池/崩溃诊断；安装时需保留 App Group 权限。",
+      "iconPath": "icons/com.jbdotparty.Erosion.png",
+      "tintColor": "#CF7D46",
+      "versions": [
+        {
+          "version": "1.0.11",
+          "buildVersion": "36",
+          "date": "2026-12-16",
+          "size": 7104594,
+          "minOSVersion": "26.0",
+          "downloadPath": "ipas/com.jbdotparty.Erosion-1.0.11.ipa",
+          "localizedDescription": "v1.0.11：全面精简主界面脚注、技术副标题和冗余测试标签。完整支持 iOS / iPadOS 27.0–27.2.1 与 27.3 beta 1；iOS 27.3 beta 2 起 Apple 已封堵 worse_query，不再支持。"
+        }
+      ]
     }
   ]
 }
