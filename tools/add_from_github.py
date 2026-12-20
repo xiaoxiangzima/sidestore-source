@@ -2,7 +2,7 @@
 """从 GitHub 仓库拉取最新 Release 里的 .ipa 并加入源。
 
 用法:
-    python3 tools/add_from_github.py owner/repo [--asset 正则] [--name ..] [--developer ..] [--icon 本地png]
+    python3 tools/add_from_github.py owner/repo [--tag mobile-latest] [--asset 正则] [--name ..] [--developer ..] [--icon 本地png]
 """
 import argparse
 import json
@@ -23,9 +23,16 @@ def gh_api(url):
     return json.loads(out)
 
 
+def version_key(name):
+    """按文件名中的版本号排序，避免滚动 Release 里拿到旧版本附件。"""
+    m = re.search(r"(\d+(?:\.\d+)+)", name)
+    return tuple(int(x) for x in m.group(1).split(".")) if m else ()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("repo", help="owner/repo")
+    ap.add_argument("--tag", help="指定 Release tag；省略则取 latest")
     ap.add_argument("--asset", default=r"\.ipa$", help="附件名匹配正则（默认匹配 .ipa 结尾）")
     ap.add_argument("--name")
     ap.add_argument("--developer")
@@ -35,11 +42,15 @@ def main():
     ap.add_argument("--tint")
     args = ap.parse_args()
 
-    rel = gh_api(f"repos/{args.repo}/releases/latest")
+    if args.tag:
+        rel = gh_api(f"repos/{args.repo}/releases/tags/{args.tag}")
+    else:
+        rel = gh_api(f"repos/{args.repo}/releases/latest")
     tag = rel.get("tag_name", "")
     assets = [a for a in rel.get("assets", []) if re.search(args.asset, a["name"], re.I)]
     if not assets:
-        raise SystemExit(f"{args.repo} 最新 Release({tag}) 里没有匹配 {args.asset} 的附件")
+        raise SystemExit(f"{args.repo} Release({tag}) 里没有匹配 {args.asset} 的附件")
+    assets.sort(key=lambda a: version_key(a["name"]), reverse=True)
     asset = assets[0]
 
     tmpdir = tempfile.mkdtemp(prefix="ss-ipa-")

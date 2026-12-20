@@ -79,6 +79,26 @@
           "localizedDescription": "v1.0.11：全面精简主界面脚注、技术副标题和冗余测试标签。完整支持 iOS / iPadOS 27.0–27.2.1 与 27.3 beta 1；iOS 27.3 beta 2 起 Apple 已封堵 worse_query，不再支持。"
         }
       ]
+    },
+    {
+      "name": "MyDouyin",
+      "bundleIdentifier": "dev.margbug.mydouyin.ios",
+      "developerName": "margbug01",
+      "subtitle": "开源十合一视频、直播与小说侧载客户端",
+      "localizedDescription": "开源原生的多平台视频、直播、小说与有声书客户端 iOS 侧载版：集成抖音、红果短剧、TikTok、哔哩哔哩、YouTube、人人视频、TVBox、番茄小说、聚合直播和喜马拉雅等模式，支持原生硬件解码、本地数据存储与插件扩展，最低要求 iOS 17.0+。",
+      "iconPath": "icons/dev.margbug.mydouyin.ios.png",
+      "tintColor": "#FE2C55",
+      "versions": [
+        {
+          "version": "0.4.6",
+          "buildVersion": "1",
+          "date": "2026-12-16",
+          "size": 19490253,
+          "minOSVersion": "17.0",
+          "downloadPath": "ipas/dev.margbug.mydouyin.ios-0.4.6.ipa",
+          "localizedDescription": "v0.4.6：iOS / iPadOS 新增默认启动平台与各模式默认启动标签页设置；聚合直播默认改为 1×1 单路画面，支持粘贴链接添加主播关注；支持与桌面端导入导出同步 MyLive 关注列表和红果匿名追剧列表/进度；iOS 侧载包最低要求 iOS 17.0+。"
+        }
+      ]
     }
   ]
 }
