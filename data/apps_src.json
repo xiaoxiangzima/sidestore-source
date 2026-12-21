@@ -10,6 +10,15 @@
       "tintColor": "#2F6BFF",
       "versions": [
         {
+          "version": "0.2.6",
+          "buildVersion": "1",
+          "date": "2026-12-20",
+          "size": 2621336,
+          "minOSVersion": "16.0",
+          "downloadPath": "ipas/com.huami.facet-0.2.6.ipa",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOG_ZH-CN.md)\n\n### Switch Operation & Verification Guide (PDF)\n\n- **English**: [`Facet_Switches_Verification_Guide_EN.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体"
+        },
+        {
           "version": "0.2.5",
           "buildVersion": "1",
           "date": "2026-12-16",
@@ -50,6 +59,15 @@
       "tintColor": "#1E8FC7",
       "versions": [
         {
+          "version": "0.9.80",
+          "buildVersion": "143",
+          "date": "2026-12-20",
+          "size": 4250537,
+          "minOSVersion": "15.0",
+          "downloadPath": "ipas/cz.kolbi.wqfiles-0.9.80.ipa",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an appli"
+        },
+        {
           "version": "0.9.75",
           "buildVersion": "141",
           "date": "2026-12-18",
@@ -89,6 +107,15 @@
       "iconPath": "icons/dev.margbug.mydouyin.ios.png",
       "tintColor": "#FE2C55",
       "versions": [
+        {
+          "version": "0.4.8",
+          "buildVersion": "1",
+          "date": "2026-12-16",
+          "size": 19708526,
+          "minOSVersion": "17.0",
+          "downloadPath": "ipas/dev.margbug.mydouyin.ios-0.4.8.ipa",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.8-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.8-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyD"
+        },
         {
           "version": "0.4.6",
           "buildVersion": "1",
