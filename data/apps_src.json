@@ -59,6 +59,15 @@
       "tintColor": "#1E8FC7",
       "versions": [
         {
+          "version": "0.9.91",
+          "buildVersion": "160",
+          "date": "2026-12-23",
+          "size": 4370774,
+          "minOSVersion": "15.0",
+          "downloadPath": "ipas/cz.kolbi.wqfiles-0.9.91.ipa",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an appli"
+        },
+        {
           "version": "0.9.90",
           "buildVersion": "144",
           "date": "2026-12-22",
@@ -97,6 +106,15 @@
       "tintColor": "#CF7D46",
       "versions": [
         {
+          "version": "1.0.18",
+          "buildVersion": "43",
+          "date": "2026-12-24",
+          "size": 7494644,
+          "minOSVersion": "26.0",
+          "downloadPath": "ipas/com.jbdotparty.Erosion-1.0.18.ipa",
+          "localizedDescription": "## Erosion-CN v1.0.18 (Build 43)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `/var/mobile/Library/Preferences`（液态玻璃与帧率浮窗）及 `/var/mobile/Library/SpringBoard`（桌面布局快照）因相册扩展沙盒限制报 `无法与帮助程序通信` 的问题：参照上游 `jailbreakdotparty/Erosion` 改为使用应用本地载体目录书签置换授权（兼容独立侧载与 `LiveContainer`），并将相册通道收回到仅处理 `Media` 与 `Containers`（["
+        },
+        {
           "version": "1.0.12",
           "buildVersion": "37",
           "date": "2026-12-23",
@@ -125,6 +143,15 @@
       "iconPath": "icons/dev.margbug.mydouyin.ios.png",
       "tintColor": "#FE2C55",
       "versions": [
+        {
+          "version": "0.4.14",
+          "buildVersion": "1",
+          "date": "2026-12-16",
+          "size": 17778910,
+          "minOSVersion": "15.0",
+          "downloadPath": "ipas/dev.margbug.mydouyin.ios-0.4.14.ipa",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.14-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.14-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/M"
+        },
         {
           "version": "0.4.12",
           "buildVersion": "1",
