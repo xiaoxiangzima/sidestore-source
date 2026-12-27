@@ -179,8 +179,17 @@
       "localizedDescription": "开源原生的多平台视频、直播、小说与有声书客户端 iOS 侧载版：集成抖音、红果短剧、TikTok、哔哩哔哩、YouTube、人人视频、TVBox、番茄小说、聚合直播和喜马拉雅等模式，支持原生硬件解码、本地数据存储与插件扩展，最低要求 iOS 17.0+。",
       "iconURL": "https://xiaoxiangzima.github.io/sidestore-source/icons/dev.margbug.mydouyin.ios.png",
       "tintColor": "#FE2C55",
-      "downloadURL": "https://xiaoxiangzima.github.io/sidestore-source/ipas/dev.margbug.mydouyin.ios-0.4.18.ipa",
+      "downloadURL": "https://xiaoxiangzima.github.io/sidestore-source/ipas/dev.margbug.mydouyin.ios-0.4.19.ipa",
       "versions": [
+        {
+          "version": "0.4.19",
+          "buildVersion": "1",
+          "date": "2026-12-16",
+          "size": 18575129,
+          "downloadURL": "https://xiaoxiangzima.github.io/sidestore-source/ipas/dev.margbug.mydouyin.ios-0.4.19.ipa",
+          "minOSVersion": "15.0",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.19-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.19-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/M"
+        },
         {
           "version": "0.4.18",
           "buildVersion": "1",
