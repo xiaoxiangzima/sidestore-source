@@ -14,8 +14,17 @@
       "localizedDescription": "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、红点角标、状态栏覆盖、相机开关、通话录音静音、快捷指令与控制中心小组件，支持 iOS 16.0–27.3 RC。",
       "iconURL": "https://xiaoxiangzima.github.io/sidestore-source/icons/com.huami.facet.png",
       "tintColor": "#2F6BFF",
-      "downloadURL": "https://xiaoxiangzima.github.io/sidestore-source/ipas/com.huami.facet-0.4.0.ipa",
+      "downloadURL": "https://xiaoxiangzima.github.io/sidestore-source/ipas/com.huami.facet-0.4.5.ipa",
       "versions": [
+        {
+          "version": "0.4.5",
+          "buildVersion": "7",
+          "date": "2026-12-29",
+          "size": 4176267,
+          "downloadURL": "https://xiaoxiangzima.github.io/sidestore-source/ipas/com.huami.facet-0.4.5.ipa",
+          "minOSVersion": "16.0",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview."
+        },
         {
           "version": "0.4.0",
           "buildVersion": "2",
@@ -206,8 +215,17 @@
       "localizedDescription": "开源原生的多平台视频、直播、小说与有声书客户端 iOS 侧载版：集成抖音、红果短剧、TikTok、哔哩哔哩、YouTube、人人视频、TVBox、番茄小说、聚合直播和喜马拉雅等模式，支持原生硬件解码、本地数据存储与插件扩展，最低要求 iOS 17.0+。",
       "iconURL": "https://xiaoxiangzima.github.io/sidestore-source/icons/dev.margbug.mydouyin.ios.png",
       "tintColor": "#FE2C55",
-      "downloadURL": "https://xiaoxiangzima.github.io/sidestore-source/ipas/dev.margbug.mydouyin.ios-0.4.22.ipa",
+      "downloadURL": "https://xiaoxiangzima.github.io/sidestore-source/ipas/dev.margbug.mydouyin.ios-0.4.24.ipa",
       "versions": [
+        {
+          "version": "0.4.24",
+          "buildVersion": "1",
+          "date": "2026-12-16",
+          "size": 22949347,
+          "downloadURL": "https://xiaoxiangzima.github.io/sidestore-source/ipas/dev.margbug.mydouyin.ios-0.4.24.ipa",
+          "minOSVersion": "15.0",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.24-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.24-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/M"
+        },
         {
           "version": "0.4.22",
           "buildVersion": "1",
