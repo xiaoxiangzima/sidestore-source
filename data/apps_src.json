@@ -216,6 +216,15 @@
       "tintColor": "#FE2C55",
       "versions": [
         {
+          "version": "0.4.26",
+          "buildVersion": "1",
+          "date": "2026-12-16",
+          "size": 23202543,
+          "minOSVersion": "15.0",
+          "downloadPath": "ipas/dev.margbug.mydouyin.ios-0.4.26.ipa",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.26-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.26-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/M"
+        },
+        {
           "version": "0.4.25",
           "buildVersion": "1",
           "date": "2026-12-16",
